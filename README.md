@@ -164,6 +164,7 @@
 | [1280-students-and-examinations](https://github.com/vaibhav3792/LeetCode/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/vaibhav3792/LeetCode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/vaibhav3792/LeetCode/tree/master/1683-invalid-tweets) |
+| [1729-find-followers-count](https://github.com/vaibhav3792/LeetCode/tree/master/1729-find-followers-count) |
 | [1934-confirmation-rate](https://github.com/vaibhav3792/LeetCode/tree/master/1934-confirmation-rate) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/vaibhav3792/LeetCode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Simulation
