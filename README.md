@@ -15,6 +15,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vaibhav3792/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vaibhav3792/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/vaibhav3792/LeetCode/tree/master/1882-process-tasks-using-servers) |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav3792/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/vaibhav3792/LeetCode/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2256-minimum-average-difference](https://github.com/vaibhav3792/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/vaibhav3792/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -38,6 +39,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav3792/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav3792/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/vaibhav3792/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav3792/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vaibhav3792/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vaibhav3792/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
@@ -95,6 +97,7 @@
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vaibhav3792/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/vaibhav3792/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav3792/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vaibhav3792/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -245,4 +248,16 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/vaibhav3792/LeetCode/tree/master/2301-match-substring-after-replacement) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav3792/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav3792/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/vaibhav3792/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
