@@ -17,6 +17,7 @@
 | [1882-process-tasks-using-servers](https://github.com/vaibhav3792/LeetCode/tree/master/1882-process-tasks-using-servers) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vaibhav3792/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav3792/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/vaibhav3792/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/vaibhav3792/LeetCode/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2256-minimum-average-difference](https://github.com/vaibhav3792/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/vaibhav3792/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -255,6 +256,7 @@
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/vaibhav3792/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vaibhav3792/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String Matching
 |  |
@@ -272,4 +274,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhav3792/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/vaibhav3792/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
