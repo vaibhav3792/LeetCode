@@ -204,6 +204,7 @@
 | [1280-students-and-examinations](https://github.com/vaibhav3792/LeetCode/tree/master/1280-students-and-examinations) |
 | [1341-movie-rating](https://github.com/vaibhav3792/LeetCode/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/vaibhav3792/LeetCode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1517-find-users-with-valid-e-mails](https://github.com/vaibhav3792/LeetCode/tree/master/1517-find-users-with-valid-e-mails) |
 | [1683-invalid-tweets](https://github.com/vaibhav3792/LeetCode/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/vaibhav3792/LeetCode/tree/master/1729-find-followers-count) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/vaibhav3792/LeetCode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
