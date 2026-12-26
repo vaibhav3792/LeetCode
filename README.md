@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0057-insert-interval](https://github.com/vaibhav3792/LeetCode/tree/master/0057-insert-interval) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vaibhav3792/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vaibhav3792/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav3792/LeetCode/tree/master/1202-smallest-string-with-swaps) |
