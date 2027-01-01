@@ -8,6 +8,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/vaibhav3792/LeetCode/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/vaibhav3792/LeetCode/tree/master/0057-insert-interval) |
+| [0169-majority-element](https://github.com/vaibhav3792/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/vaibhav3792/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vaibhav3792/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vaibhav3792/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -147,6 +148,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/vaibhav3792/LeetCode/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/vaibhav3792/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/vaibhav3792/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vaibhav3792/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav3792/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -187,6 +189,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/vaibhav3792/LeetCode/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/vaibhav3792/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/vaibhav3792/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/vaibhav3792/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1202-smallest-string-with-swaps](https://github.com/vaibhav3792/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -205,6 +208,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vaibhav3792/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/vaibhav3792/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [1267-count-servers-that-communicate](https://github.com/vaibhav3792/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Database
@@ -311,6 +315,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/vaibhav3792/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/vaibhav3792/LeetCode/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
@@ -320,4 +325,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/vaibhav3792/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vaibhav3792/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
